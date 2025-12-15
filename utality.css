@@ -1,0 +1,60 @@
+
+.container {
+    max-width: 1440px;
+    width: 90%;
+    margin: 0 auto;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.flex-row{
+    display: flex;
+}
+span{
+    color: var(--primary-color);
+}
+
+.text-center {
+    text-align: center;
+}
+h1{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 45px;
+line-height: 50px;
+color: #4D4D4D;
+}
+h2{
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 36px;
+line-height: 44px;
+color: #4D4D4D;
+}
+p{
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 24px;
+color: #717171;
+}
+.py{
+    padding-block: 15px 35px ;
+}
+
+.py-2 {
+    margin-block: 30px;
+}
+
+.py-3 {
+   padding-block: 20px;
+}
+
+.py-4 {
+    padding-top: 20px;
+}
